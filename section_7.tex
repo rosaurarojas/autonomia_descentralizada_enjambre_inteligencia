@@ -1,0 +1,46 @@
+\section{Conclusiones y Trabajos Futuros}
+
+Cerrar un estudio de esta naturaleza siempre genera una mezcla de satisfacción y humildad. Después de recorrer los fundamentos, la propuesta concreta y los resultados obtenidos, queda clara la distancia que aún separa la simulación prometedora de los despliegues robustos a escala real.
+
+\subsection{7.1 Conclusiones Principales}
+
+Particularmente llamativo es el hecho de que una arquitectura descentralizada por capas logra integrar robustez, escalabilidad y gestión de heterogeneidad sin sacrificar el principio fundamental de autonomía local. Los experimentos demostraron que el sistema mantiene cohesión operativa bajo niveles de fallo que habrían colapsado enfoques más rígidos, al tiempo que escala de forma eficiente hasta cientos de agentes.
+
+Xia et al. (\cite{Xia2024Decentralized}) sentaron bases importantes para el control distribuido en swarms UAV. Nuestra contribución extiende esos principios incorporando mecanismos de auto-organización y abstracción de estados que permiten operar de manera efectiva en entornos heterogéneos y dinámicos. Los resultados confirman que el consenso no solo se alcanza, sino que se mantiene de forma resiliente, con degradación gradual ante perturbaciones en lugar de fallos catastróficos.
+
+En síntesis, este trabajo valida que las arquitecturas de autonomía descentralizada representan una vía viable y superior para sistemas de inteligencia de enjambre en escenarios reales. La combinación de teoría de grafos dinámicos, consenso resiliente y control multi-capa ofrece un marco práctico que equilibra múltiples objetivos conflictivos.
+
+\subsection{7.2 Recomendaciones}
+
+Uno de los desafíos persistentes que surge al traducir investigación a práctica radica en la selección juiciosa de qué simplificar y qué reforzar. Para implementadores, recomendamos priorizar la robustez de la capa reactiva, ya que pequeños ajustes allí repercuten fuertemente en la estabilidad global. Asimismo, resulta aconsejable implementar esquemas adaptativos de control de comunicación que reduzcan el tráfico en condiciones de buena conectividad y lo incrementen solo cuando la incertidumbre crece.
+
+Desde el punto de vista de diseño, conviene adoptar perfiles de capacidades normalizados desde el inicio del desarrollo. Esta práctica facilita la incorporación futura de nuevas plataformas sin requerir rediseños mayores. En misiones críticas, además, sugerimos incluir modos de degradación explícitos que permitan al enjambre pasar a comportamientos conservadores cuando se detecten anomalías generalizadas.
+
+Estas recomendaciones no pretenden ser exhaustivas, pero sí derivan directamente de las lecciones aprendidas durante las simulaciones y el análisis de limitaciones.
+
+\subsection{7.3 Líneas de Investigación Futuras}
+
+Lejos de ser un asunto resuelto, el camino hacia enjambres completamente autónomos y confiables aún guarda desafíos sustanciales. Wang et al. (\cite{Wang2024IFDSDA}) destacaron la importancia de la fusión resiliente de información bajo condiciones adversas. Una extensión natural de este trabajo consistiría en integrar sus técnicas con aprendizaje por refuerzo multi-agente para permitir adaptación en tiempo real a entornos no estacionarios.
+
+Otras direcciones prometedoras incluyen el desarrollo de protocolos de consenso seguros frente a agentes adversarios, la incorporación de sensores cuánticos o de nueva generación para mejorar la estimación distribuida, y la validación cruzada en bancos de prueba físicos con decenas o centenas de unidades heterogéneas. También merece atención el estudio de aspectos éticos y regulatorios asociados al despliegue de enjambres autónomos en espacios compartidos.
+
+Resulta revelador observar cómo cada avance en robustez abre nuevas preguntas sobre escalabilidad cognitiva del colectivo. ¿Hasta qué punto un enjambre puede tomar decisiones estratégicas complejas sin intervención humana? Explorar esta frontera exigirá colaboración interdisciplinaria entre robótica, teoría de control, aprendizaje automático y ciencias cognitivas.
+
+En última instancia, las líneas futuras aquí esbozadas buscan no solo mejorar métricas cuantitativas, sino avanzar hacia sistemas que exhiban verdadera inteligencia colectiva adaptable y confiable. El trabajo presentado constituye, esperamos, un peldaño útil en esa dirección.
+
+\begin{table}[h]
+\centering
+\caption{Resumen de contribuciones y limitaciones}
+\label{tab:summary}
+\begin{tabular}{lc}
+\hline
+Aspecto & Estado actual \\
+\hline
+Robustez ante fallos & Alta (hasta 35\%) \\
+Escalabilidad demostrada & Hasta 500 agentes \\
+Gestión de heterogeneidad & Efectiva mediante abstracción \\
+Limitación principal & Validación en hardware real \\
+Impacto práctico & Alto en entornos dinámicos \\
+\hline
+\end{tabular}
+\end{table}

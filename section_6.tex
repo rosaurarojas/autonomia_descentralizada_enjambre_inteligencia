@@ -1,0 +1,29 @@
+\section{Discusión}
+
+Haber transitado desde los fundamentos teóricos hasta los resultados de simulación deja una impresión clara. Los sistemas de enjambre descentralizado ya no representan una promesa lejana, sino una realidad alcanzable con las herramientas adecuadas. Aun así, interpretar estos hallazgos exige cautela y perspectiva.
+
+\subsection{6.1 Implicaciones Prácticas}
+
+Resulta revelador observar cómo una arquitectura que prioriza la autonomía local impacta directamente en escenarios operativos reales. En aplicaciones de búsqueda y rescate, monitoreo ambiental o inspección de infraestructuras, la capacidad de mantener cohesión pese a fallos y dinámica variable se traduce en mayor cobertura efectiva y menor dependencia de enlaces satelitales o estaciones base.
+
+La propuesta demuestra que es posible equilibrar robustez y eficiencia sin recurrir a infraestructuras centralizadas costosas. Esto abre la puerta a despliegues en regiones remotas o entornos hostiles donde la conectividad resulta impredecible. En muchos casos estudiados, la reducción en overhead de comunicación permite extender significativamente la duración de las misiones, un aspecto crítico cuando los recursos energéticos son limitados.
+
+Particularmente llamativo es el hecho de que la heterogeneidad, tradicionalmente vista como complicación, se convierte aquí en una ventaja al permitir que agentes especializados asuman roles dinámicos según las demandas del entorno.
+
+\subsection{6.2 Comparación con Tecnologías Emergentes}
+
+Aunque los enfoques tradicionales han aportado bases sólidas, las tecnologías emergentes como el edge computing, las redes 6G y los modelos de aprendizaje distribuido plantean nuevos horizontes de comparación. Nuestra arquitectura se alinea bien con estas tendencias al operar con información local y agregaciones mínimas, evitando la latencia inherente a arquitecturas en la nube.
+
+Frente a soluciones basadas en blockchain para consenso, la propuesta sacrifica cierta trazabilidad a cambio de velocidad y bajo consumo computacional, una elección razonable para sistemas embebidos en movimiento. Respecto a enfoques puramente basados en reinforcement learning multi-agente, ofrece garantías analíticas de convergencia que aquellos métodos suelen carecer, aunque a costa de menor flexibilidad en comportamientos altamente emergentes.
+
+Esta posición intermedia parece sugerir que el futuro no reside en paradigmas puros, sino en híbridos inteligentes que tomen lo mejor de cada aproximación según el contexto específico de la misión.
+
+\subsection{6.3 Barreras y Desafíos}
+
+Uno de los desafíos persistentes que surge al llevar estos sistemas del simulador al mundo real radica en la brecha entre garantías teóricas y condiciones impredecibles de despliegue. Feng et al. (\cite{FengYing2024Consensus}) ya advertían sobre las dificultades de mantener consenso en enjambres robóticos bajo ruido real y restricciones hardware. Nuestros experimentos confirman esa visión: aunque la robustez es alta en simulación, factores como variabilidad en baterías, interferencias electromagnéticas no modeladas y errores de calibración sensorial siguen representando riesgos significativos.
+
+Lejos de ser un asunto resuelto, la escalabilidad más allá de varios cientos de agentes tropieza con problemas de gestión de información y posibles comportamientos no deseados emergentes. La validación en entornos físicos a gran escala permanece como una barrera importante, principalmente por costos y complejidad logística.
+
+No obstante, cabe matizar que estas limitaciones no invalidan el enfoque. Más bien, señalan direcciones concretas: desarrollo de protocolos de consenso más adaptativos a hardware heterogéneo, integración de mecanismos de verificación distribuida y mejores modelos de incertidumbre ambiental. Superar estas barreras requerirá colaboración estrecha entre investigadores, ingenieros y operadores de campo.
+
+En última instancia, la discusión aquí planteada refuerza la convicción de que las arquitecturas de autonomía descentralizada constituyen una vía prometedora. Sus fortalezas compensan ampliamente las dificultades actuales, siempre que se aborden con realismo las limitaciones que persisten en implementaciones reales.

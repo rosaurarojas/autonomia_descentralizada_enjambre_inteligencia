@@ -1,0 +1,26 @@
+{
+    "fig1.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas, sin sombras, sin gradientes, sin texto incrustado dentro de elementos gráficos. Diagrama comparativo lado a lado: Arquitectura Centralizada (izquierda) vs Descentralizada (derecha) en sistemas de enjambre. Panel izquierdo: nodo central grande conectado a múltiples agentes con flechas, punto rojo de fallo crítico. Panel derecho: agentes interconectados en malla dinámica con enlaces variables, iconos de robustez y escalabilidad. Incluir métricas comparativas con barras o indicadores minimalistas. Diseño vectorial limpio, estilo IEEE profesional y técnico."
+    },
+    "consensus_graph.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas gruesas. Muestra un grafo dinámico con nodos circulares de tamaños diferentes representando agentes heterogéneos (drones, robots terrestres), aristas con flechas bidireccionales y algunas discontinuas para enlaces intermitentes. Curvas suaves indicando flujos de información de consenso. Sin sombras, sin gradientes, sin texto incrustado, sin elementos decorativos."
+    },
+    "uav_swarm_layers.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A. Diagrama de arquitectura multi-capa vertical: tres bloques rectangulares apilados etiquetados conceptualmente por posición (misión, coordinación, reactivo). Iconos minimalistas de UAV en formación hexagonal conectados por líneas delgadas. Flechas de flujo entre capas y hacia un entorno con obstáculos. Sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, estilo limpio IEEE."
+    },
+    "graph_dynamic_model.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas. Muestra grafo dinámico con múltiples snapshots temporales de nodos (círculos de tamaños variados para heterogeneidad), aristas que aparecen/desaparecen, flechas de flujo de información de consenso, curvas suaves representando evolución temporal. Sin sombras, sin gradientes, sin texto incrustado, sin elementos decorativos."
+    },
+    "resilient_consensus.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A. Diagrama de flujo vertical multi-capa mostrando agentes, detección de anomalías, fusión de información y salida de consenso. Iconos minimalistas de nodos UAV/robóticos, bloques rectangulares para módulos, flechas direccionales con algunas marcadas como fallidas. Estilo limpio IEEE, sin sombras, sin gradientes, sin texto incrustado."
+    },
+    "proposed_architecture.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas. Diagrama vertical de tres capas rectangulares apiladas (misión superior, coordinación media, reactiva inferior). Iconos minimalistas de UAV y robots heterogéneos conectados por líneas de flujo bidireccionales entre capas y horizontalmente entre agentes. Flechas curvas mostrando consenso y auto-organización. Nodos de diferentes tamaños para heterogeneidad. Estilo limpio IEEE, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, sin elementos decorativos."
+    },
+    "discussion_challenges.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas. Diagrama conceptual dividido en tres bloques interconectados representando Implicaciones Prácticas, Tecnologías Emergentes y Barreras. Iconos minimalistas de UAV en enjambre, redes dinámicas, escudos de robustez y signos de advertencia para desafíos. Flechas bidireccionales mostrando relaciones entre bloques. Estilo limpio IEEE, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, sin elementos decorativos."
+    },
+    "future_research.png": {
+        "prompt_ia": "2D technical vector diagram, engineering schematic, flat design, minimalista, fondo blanco puro, colores azul cobalto #0047AB y gris técnico #4A4A4A, negro para líneas y flechas. Diagrama conceptual de árbol o mind-map mostrando ramas de investigación futura: consenso seguro, aprendizaje distribuido, validación física, ética y regulación. Iconos minimalistas de UAV en enjambre, escudos, redes neuronales y signos de interrogación. Flechas conectando nodos centrales con extensiones. Estilo limpio IEEE, sin sombras, sin gradientes, sin texto incrustado dentro de la imagen, sin elementos decorativos."
+    }
+}

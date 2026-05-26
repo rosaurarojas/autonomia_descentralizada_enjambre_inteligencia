@@ -1,0 +1,65 @@
+\section{Metodologías de Autonomía Descentralizada}
+
+Construir autonomía real en enjambres exige ir más allá de la mera convergencia numérica. Las metodologías deben abrazar la incertidumbre, la heterogeneidad y el cambio constante de topología. Resulta revelador observar cómo marcos aparentemente abstractos terminan definiendo el límite práctico entre coordinación elegante y caos operativo.
+
+\subsection{3.1 Modelos de Grafos Dinámicos}
+
+Uno de los desafíos persistentes que surge al modelar sistemas de enjambre radica en capturar la evolución temporal de las interacciones. Los grafos estáticos ofrecen poco valor aquí. En su lugar, se recurre a secuencias de grafos conmutados o a uniones de intervalos temporales que garantizan conectividad persistente.
+
+Yasser et al. (\cite{Yasser2024Optimized}) desarrollan algoritmos optimizados de comunicación descentralizada que explotan precisamente estas propiedades para asignación dinámica de tareas. Su formulación integra costos de enlace y predicción de movilidad, logrando reducir significativamente el overhead de comunicación sin sacrificar completitud. Particularmente llamativo es el hecho de que el enfoque mantiene desempeño aceptable incluso cuando la densidad de agentes fluctúa de manera abrupta.
+
+En muchos casos estudiados, el modelo de consenso básico toma la forma
+\begin{equation}
+\dot{x}_i(t) = \sum_{j \in \mathcal{N}_i(t)} a_{ij}(t) (x_j(t) - x_i(t)),
+\label{eq:consensus}
+\end{equation}
+donde $\mathcal{N}_i(t)$ representa el conjunto de vecinos en el instante $t$ y $a_{ij}(t)$ los pesos de comunicación variables. Aunque esta ecuación parece simple, su análisis bajo grafos dirigidos y con retardos revela complejidades que tienden a subestimarse en la literatura teórica.
+
+No obstante, cabe matizar que la mera garantía de convergencia asintótica resulta insuficiente para misiones críticas. La velocidad de consenso y la robustez ante perturbaciones locales se vuelven métricas decisivas.
+
+\subsection{3.2 Consenso Resiliente y Aprendizaje Federado}
+
+Lejos de ser un asunto resuelto, lograr consenso resiliente exige mecanismos que detecten y mitiguen el impacto de agentes maliciosos o enlaces fallidos sin recurrir a un supervisor central. Aquí surge una conexión natural con técnicas de aprendizaje federado, donde los agentes actualizan modelos locales y comparten solo parámetros agregados.
+
+Wang et al. (\cite{Wang2024IFDSDA}) proponen un esquema de fusión de información para toma de decisiones descentralizada que combina filtrado de consenso con mecanismos de detección de anomalías basados en residuos. Su método destaca por mantener integridad incluso cuando hasta un 20\% de los nodos experimentan fallos de comunicación o comportamientos desviados. En entornos heterogéneos, esta resiliencia se traduce en menor degradación del rendimiento colectivo.
+
+Aun así, la integración con aprendizaje federado introduce nuevos retos. La no-iid de los datos locales tiende a ralentizar la convergencia global, mientras que las restricciones computacionales de los agentes embebidos limitan la complejidad de los modelos. Estos trade-offs obligan a arquitecturas híbridas que alternan entre fases de consenso rápido y periodos de refinamiento local.
+
+\subsection{3.3 Estándares y Métricas de Evaluación}
+
+Aunque los avances algorítmicos son notables, la ausencia de marcos de evaluación unificados sigue obstaculizando la comparación justa entre propuestas. Yasser et al. (\cite{Yasser2024Optimized}) contribuyen precisamente en esta dirección al definir métricas de eficiencia que combinan tiempo de convergencia, consumo energético y tasa de éxito en asignación de tareas bajo grafos dinámicos.
+
+Resulta especialmente útil distinguir entre métricas locales (error de seguimiento individual) y globales (cohesión del enjambre, cobertura del área). En escenarios reales, además, la latencia de decisión y la tasa de recuperación ante fallos adquieren relevancia comparable a la precisión numérica.
+
+\begin{table}[h]
+\centering
+\caption{Métricas de evaluación para sistemas de consenso descentralizado}
+\label{tab:metrics}
+\begin{tabular}{lcc}
+\hline
+Métrica & Descripción & Uso típico \\
+\hline
+Tiempo de convergencia & Intervalo hasta $\epsilon$-consenso & Análisis teórico \\
+Índice de robustez & Porcentaje de nodos fallidos tolerados & Simulaciones \\
+Eficiencia energética & Consumo por agente y misión & Implementaciones UAV \\
+Conectividad algebraica promedio & $\lambda_2$ del Laplaciano temporal & Diseño de protocolos \\
+Tasa de éxito misional & Porcentaje de objetivos cumplidos & Pruebas en campo \\
+\hline
+\end{tabular}
+\end{table}
+
+La comunidad parece sugerir, cada vez con mayor insistencia, que los estándares futuros deberán incorporar no solo desempeño nominal sino también degradación graceful bajo condiciones degradadas. Esta visión más madura alinea mejor con las demandas de despliegues operativos prolongados.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{graph_dynamic_model.png}
+\caption{Flujo de coordinación en modelo de grafos dinámicos heterogéneos (Figura 2).}
+\label{fig:coordination_flow}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{resilient_consensus.png}
+\caption{Esquema de consenso resiliente con capas de detección de fallos y fusión de información.}
+\label{fig:resilient_schema}
+\end{figure}

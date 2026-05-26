@@ -1,0 +1,60 @@
+\section{Antecedentes y Estado del Arte}
+
+Aunque los enfoques centralizados han dominado durante décadas el control de sistemas multi-agente, su fragilidad ante fallos individuales y la escalabilidad limitada han impulsado un giro hacia arquitecturas descentralizadas. Resulta revelador observar cómo la convergencia a estados comunes emerge incluso en redes con topologías cambiantes y agentes heterogéneos.
+
+\subsection{2.1 Algoritmos de Consenso en Multi-Agente}
+
+Uno de los desafíos persistentes que surge al analizar sistemas multi-agente radica en lograr acuerdo sobre variables compartidas sin un coordinador global. Los protocolos clásicos, como el modelo de Vicsek y sus extensiones basadas en Laplacianos, han demostrado convergencia asintótica bajo condiciones de conectividad persistente. No obstante, cabe matizar que su robustez se deteriora rápidamente en entornos con ruido de medición o enlaces intermitentes.
+
+Estudios recientes profundizan en mecanismos más resilientes. Feng et al. (\cite{FengYing2024Consensus}) proponen un esquema de consenso descentralizado para enjambres robóticos enfocado en evitación de colisiones, integrando términos de repulsión locales con reglas de alineación ponderadas. Su enfoque destaca por mantener cohesión grupal incluso cuando una fracción significativa de agentes experimenta fallos de comunicación. Particularmente llamativo es el hecho de que el algoritmo logra convergencia exponencial bajo grafos dinámicos que satisfacen la condición de unión de grafos fuertemente conectados en intervalos acotados.
+
+En muchos casos estudiados, sin embargo, estos métodos asumen homogeneidad en las capacidades de los agentes. Esta suposición limita su aplicabilidad directa a escenarios reales donde drones, robots terrestres y sensores fijos coexisten con dinámicas y restricciones energéticas distintas.
+
+\subsection{2.2 Swarm Intelligence y Control Basado en Grafos}
+
+Lejos de ser un asunto resuelto, la integración de inteligencia de enjambre con teoría de grafos revela conexiones profundas entre comportamiento colectivo emergente y propiedades algebraicas de la red. El control basado en Laplacianos permite diseñar protocolos donde la segunda eigenvalue menor (conectividad algebraica) predice directamente la velocidad de consenso.
+
+Técnicas inspiradas en colonias de hormigas y bandadas de aves han evolucionado hacia formulaciones híbridas que combinan optimización estocástica con control determinista. Resulta especialmente útil el empleo de grafos de comunicación dirigidos y conmutados, donde matrices de adyacencia variables capturan tanto movilidad como fallos. Aquí, la robustez no depende solo de la topología instantánea sino de la persistencia de caminos de información a lo largo del tiempo.
+
+Aunque estos marcos teóricos ofrecen garantías de estabilidad, tienden a subestimar el impacto de retardos de comunicación y restricciones de ancho de banda en implementaciones embebidas. Esta brecha entre teoría y práctica motiva el desarrollo de protocolos adaptativos que ajustan ganancias de control en tiempo real según la calidad estimada de los enlaces.
+
+\begin{table}[h]
+\centering
+\caption{Comparativa de protocolos de consenso (Tabla 2)}
+\label{tab:consensus_comparison}
+\begin{tabular}{lcccc}
+\hline
+Protocolo & Tipo & Robustez a fallos & Escalabilidad & Aplicabilidad dinámica \\
+\hline
+Vicsek clásico & Promedio & Media & Alta & Limitada \\
+Olfati-Saber & Laplaciano & Alta & Media & Moderada \\
+FengYing et al. (2024) & Híbrido repulsión-alineación & Alta & Alta & Alta \\
+Raft adaptado & Líder-follower & Muy alta & Baja & Baja \\
+Propuesto multi-capa & Distribuido heterogéneo & Muy alta & Alta & Alta \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{2.3 Aplicaciones en UAV y Robótica}
+
+Particularmente llamativo es el hecho de que las aplicaciones en enjambres de vehículos aéreos no tripulados (UAV) han pasado de demostraciones controladas en laboratorios a pruebas en entornos operativos complejos. La coordinación descentralizada permite mapeo cooperativo, búsqueda y rescate, y vigilancia persistente sin dependencia de infraestructura terrestre.
+
+Xia et al. (\cite{Xia2024Decentralized}) presentan una arquitectura multi-capa para control descentralizado de swarms UAV que combina consenso de alto nivel para objetivos de misión con control reactivo de bajo nivel para formación y evitación de obstáculos. Su propuesta supera enfoques centralizados tanto en tolerancia a pérdida de nodos como en tiempo de respuesta ante perturbaciones ambientales. No obstante, cabe matizar que el consumo energético sigue representando un cuello de botella cuando el enjambre escala más allá de varias decenas de unidades.
+
+En robótica terrestre, experiencias similares muestran que la heterogeneidad de plataformas (ruedas, patas, orugas) exige protocolos de consenso que operen sobre variables abstractas en lugar de estados físicos directos. Esta abstracción facilita la interoperabilidad pero introduce desafíos de consistencia semántica entre agentes.
+
+En conjunto, la literatura reciente sugiere que la verdadera frontera ya no reside en lograr consenso básico, sino en mantenerlo de forma eficiente y segura bajo incertidumbre continua, movilidad extrema y posibles comportamientos adversarios. Los siguientes capítulos exploran precisamente cómo las arquitecturas de autonomía descentralizada aquí revisadas pueden evolucionar hacia soluciones más robustas y escalables.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{consensus_graph.png}
+\caption{Diagrama esquemático de consenso distribuido en grafo dinámico heterogéneo con agentes de diferentes capacidades.}
+\label{fig:consensus_graph}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\linewidth]{uav_swarm_layers.png}
+\caption{Arquitectura multi-capa descentralizada para enjambre UAV mostrando interacción entre capas de misión, coordinación y control reactivo.}
+\label{fig:uav_layers}
+\end{figure}
